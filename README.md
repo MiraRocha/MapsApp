@@ -52,4 +52,8 @@ Para correres este projeto localmente, segue estes passos:
 *   **Lifecycle:** Observação e gestão do estado do ciclo de vida do mapa dentro de composables.
 
 ---
+<img width="531" height="1015" alt="Captura de ecrã 2026-05-06 102034" src="https://github.com/user-attachments/assets/c4ef44f1-dead-4cdd-9123-9a6bccacc040" />
+<img width="483" height="920" alt="Captura de ecrã 2026-05-06 101941" src="https://github.com/user-attachments/assets/de267d11-2eff-4acb-9b76-b83847912a22" />
+<img width="492" height="935" alt="Captura de ecrã 2026-05-06 101736" src="https://github.com/user-attachments/assets/93666a8e-c3a8-4b35-b904-9ec1115d3854" />
+
 
